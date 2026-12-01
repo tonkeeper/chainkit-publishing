@@ -1,8 +1,8 @@
 // swift-tools-version: 6.2
 //
-// ChainKit 26.11.14 (Release)
-// Built from 0061c81de38e4a6522c247afb40aec6239ede632
-// with kotlin 2.4.10 | Xcode 26.6 | iOS SDK 26.5 | wallet-core 4.8.3
+// ChainKit 26.11.15 (Release)
+// Built from 76bbcaea37ea2183f78414e363a09c937022e36f
+// with kotlin 2.4.10 | Xcode 26.6 | iOS SDK 26.5 | wallet-core 4.10.0
 
 import PackageDescription
 
@@ -25,18 +25,18 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ChainKit",
-            url: "https://github.com/tonkeeper/chainkit-publishing/releases/download/26.11.14/ChainKit.xcframework.zip",
-            checksum: "7ac290668a7809bcbe28795ceaa1e0f3c781ad60891add23be192aab8d693c41"
+            url: "https://github.com/tonkeeper/chainkit-publishing/releases/download/26.11.15/ChainKit.xcframework.zip",
+            checksum: "c8d1d5f6983bfe29bcb6244f1df2c9016b34be660f22ca4098226571d6544026"
         ),
         .binaryTarget(
             name: "WalletCore",
-            url: "https://github.com/trustwallet/wallet-core/releases/download/4.8.3/WalletCore.xcframework.zip",
-            checksum: "c8a59e00c1d936a6e892990562bfffa33297b43e45ea79dcd4d90eb464382de3"
+            url: "https://github.com/trustwallet/wallet-core/releases/download/4.10.0/WalletCore.xcframework.zip",
+            checksum: "edd5dc6d32ae674252c5f4f016939d325d0618afa30c278f71b47b3d93c97293"
         ),
         .binaryTarget(
             name: "WalletCoreSwiftProtobuf",
-            url: "https://github.com/trustwallet/wallet-core/releases/download/4.8.3/WalletCoreSwiftProtobuf.xcframework.zip",
-            checksum: "bb0ca314eba47a42043168a11f3323df556d23fcc18af473fdbc378eaf733927"
+            url: "https://github.com/trustwallet/wallet-core/releases/download/4.10.0/WalletCoreSwiftProtobuf.xcframework.zip",
+            checksum: "246a72cd03d4c470cc17b3e71be686e495fc40224baa3361ccfe6bae9c890f9f"
         ),
         .target(
             name: "ChainKitSupport",

@@ -1,7 +1,7 @@
 // swift-tools-version: 6.2
 //
-// ChainKit 26.12.2 (Release)
-// Built from 7b1475b44a9d92a0ad2f6387e14fd641150d4d1c
+// ChainKit 26.12.3-beta (Release)
+// Built from 4c27891830977894307388623dddb96292c03b39
 // with kotlin 2.4.10 | Xcode 26.6 | iOS SDK 26.5 | wallet-core 4.10.0
 
 import PackageDescription
@@ -25,8 +25,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ChainKit",
-            url: "https://github.com/tonkeeper/chainkit-publishing/releases/download/26.12.2/ChainKit.xcframework.zip",
-            checksum: "e41250ac367d9bde99dd933d0c31a90ac7978fe0d2337e079eff5fd1296027f2"
+            url: "https://github.com/tonkeeper/chainkit-publishing/releases/download/26.12.3-beta/ChainKit.xcframework.zip",
+            checksum: "139699a14a853b2a8748406206ddb6d3598591c3eaf17e06645db511726559ed"
         ),
         .binaryTarget(
             name: "WalletCore",
